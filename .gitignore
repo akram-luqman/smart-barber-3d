@@ -1,0 +1,155 @@
+# ============================================================
+# SMART BARBER 3D — Git Ignore Rules
+# ============================================================
+# Keep source code, documentation, configuration templates,
+# and approved small assets in Git.
+# Do NOT commit secrets, local environments, private user data,
+# raw datasets, temporary files, or unapproved model weights.
+#
+# Review dataset/model licenses and file sizes before publishing.
+# ============================================================
+
+
+# 1. Python environments, caches, and test artefacts
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# 2. Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+!.env.template
+secrets/
+*.pem
+*.key
+
+# Android signing keys and local machine configuration
+*.jks
+*.keystore
+key.properties
+local.properties
+
+
+# 3. Local databases, user data, and private files
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local data directories
+data/
+
+# Exclude raw/processed datasets but keep their folder placeholders
+datasets/raw/*
+datasets/processed/*
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+
+
+# 4. AI training outputs and model weights
+# Keep checkpoint/export directories, but not generated files
+ai_lab/models/*/checkpoints/*
+!ai_lab/models/*/checkpoints/.gitkeep
+ai_lab/models/*/exports/*
+!ai_lab/models/*/exports/.gitkeep
+
+# Model files are excluded by default.
+# Publish selected files only after checking license and size.
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+
+
+# 5. Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+.flutter-*
+
+# Project-specific Flutter app paths
+android_app/.dart_tool/
+android_app/build/
+android_app/.flutter-plugins*
+android_app/android/.gradle/
+
+# Generated Flutter Android plugin registrant
+android_app/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+
+
+# 6. Android / Gradle
+.gradle/
+**/.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+
+# 7. IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+
+# 8. Logs, temporary files, and backups
+logs/
+*.log
+temp/
+tmp/
+cache/
+_backup_before_restructure/
+*.bak
+*.tmp
+*.swp
+*.swo
+
+
+# 9. Personal media (review before publishing)
+*.mp4
+*.mov
+*.jpg.bak
+
+
+# 10. Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 11. Archive files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bz2
+*.xz
